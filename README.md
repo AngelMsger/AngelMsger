@@ -21,6 +21,7 @@
 # cat ~/.identity
 role:     Developer · Team Leader        # backend leader @ FineX / FanRuan
 building: No-Code & IAM SaaS · Database Internals
+open_src: Governed Knowledge · Agentic Tooling
 learning: Deep Learning & LLMs
 based_in: Tokyo, Japan                   # 🎓 Soochow University
 loves:    JRPG · ACG · Photography 📷
@@ -39,10 +40,14 @@ mission:  Turn Unthinkable to Reality.
 
 <div align="center">
 
-[![CF-LSH-HE](https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=AngelMsger&repo=CF-LSH-HE&description_lines_count=2&bg_color=070711&title_color=29e0ff&text_color=c9d3e6&icon_color=ff3d81&border_color=23233f)](https://github.com/AngelMsger/CF-LSH-HE)
-[![Lensight](https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=AngelMsger&repo=Lensight&description_lines_count=2&bg_color=070711&title_color=29e0ff&text_color=c9d3e6&icon_color=ff3d81&border_color=23233f)](https://github.com/AngelMsger/Lensight)
+[![Inspiration](https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=AngelMsger&repo=Inspiration&description_lines_count=2&bg_color=070711&title_color=29e0ff&text_color=c9d3e6&icon_color=ff3d81&border_color=23233f)](https://github.com/AngelMsger/Inspiration)
+[![fx-devkit](https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=AngelMsger&repo=fx-devkit&description_lines_count=2&bg_color=070711&title_color=29e0ff&text_color=c9d3e6&icon_color=ff3d81&border_color=23233f)](https://github.com/AngelMsger/fx-devkit)
 [![confluence-cli](https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=AngelMsger&repo=confluence-cli&description_lines_count=2&bg_color=070711&title_color=29e0ff&text_color=c9d3e6&icon_color=ff3d81&border_color=23233f)](https://github.com/AngelMsger/confluence-cli)
 [![bitbucket-cli](https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=AngelMsger&repo=bitbucket-cli&description_lines_count=2&bg_color=070711&title_color=29e0ff&text_color=c9d3e6&icon_color=ff3d81&border_color=23233f)](https://github.com/AngelMsger/bitbucket-cli)
+[![openobserve-cli](https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=AngelMsger&repo=openobserve-cli&description_lines_count=2&bg_color=070711&title_color=29e0ff&text_color=c9d3e6&icon_color=ff3d81&border_color=23233f)](https://github.com/AngelMsger/openobserve-cli)
+[![CF-LSH-HE](https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=AngelMsger&repo=CF-LSH-HE&description_lines_count=2&bg_color=070711&title_color=29e0ff&text_color=c9d3e6&icon_color=ff3d81&border_color=23233f)](https://github.com/AngelMsger/CF-LSH-HE)
+
+<sub>**More in the suite** — [`jira-cli`](https://github.com/AngelMsger/jira-cli) · [`jenkins-cli`](https://github.com/AngelMsger/jenkins-cli) · [`prometheus-cli`](https://github.com/AngelMsger/prometheus-cli) · [`wecom-chat-cli`](https://github.com/AngelMsger/wecom-chat-cli) · [`wecom-channel-cli`](https://github.com/AngelMsger/wecom-channel-cli) · [`wecom-calendar-cli`](https://github.com/AngelMsger/wecom-calendar-cli) · [`agent-cli-kit`](https://github.com/AngelMsger/agent-cli-kit) · [`Lensight`](https://github.com/AngelMsger/Lensight)</sub>
 
 [`$ git clone — view all repositories →`](https://github.com/AngelMsger?tab=repositories)
 
